@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #fbf9f6;
+    --foreground: #292524;
+    --card: #ffffff;
+    --border: #decbb9;
+    --muted: #f6f1eb;
+    --muted-foreground: #78716c;
+    --primary: #3d543d;
+    --ring: #4c6a4c;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    /* Fluid base font size for mobile -> tablet -> laptop */
+    font-size: clamp(14.5px, 0.4vw + 13px, 16px);
+  }
+
+  /* Auto-scale typography, spacing, rem grids & containers for FHD, 2K, and 3K screens */
+  @media (min-width: 1536px) {
+    html {
+      font-size: clamp(16px, 0.85vw + 3px, 28px);
+    }
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+/* Custom subtle glow & effects */
+.glass-nav {
+  background: rgba(251, 249, 246, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.text-gold {
+  color: #b89478;
+}
