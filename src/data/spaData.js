@@ -1,3 +1,7 @@
+import guestWoman1 from '../assets/avatars/guest-woman-1.jpg';
+import guestMan1 from '../assets/avatars/guest-man-1.jpg';
+import guestMan2 from '../assets/avatars/guest-man-2.jpg';
+
 export const treatments = [
   {
     id: 'deep-tissue',
@@ -121,47 +125,29 @@ export const packages = [
 export const testimonials = [
   {
     id: "1",
-    quote: "Time completely slows down here. The Shirodhara ritual melted months of stress in one afternoon.",
-    author: "Elena Rostova",
-    role: "Architect",
-    company: "Shirodhara",
+    quote: "Warm sandalwood scents and deeply attentive therapists. Truly the finest spa in Mumbai.",
+    author: "Vikramaditya Malhotra",
+    role: "Guest",
+    company: "Deep Tissue",
     rating: 5,
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    avatar: guestMan2
   },
   {
     id: "2",
-    quote: "Warm sandalwood scents and deeply attentive therapists. Truly the finest spa in Mumbai.",
-    author: "Julian Chen",
-    role: "Creative Director",
-    company: "Deep Tissue",
+    quote: "Time completely slows down here. The Shirodhara ritual melted months of stress in one afternoon.",
+    author: "Aarohi Deshmukh",
+    role: "Guest",
+    company: "Shirodhara",
     rating: 5,
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+    avatar: guestWoman1
   },
   {
     id: "3",
-    quote: "Our Couples Harmony retreat—from the private cedar sauna to the hot stone massage—was pure bliss.",
-    author: "Sophia & Liam Wright",
-    role: "Guests",
-    company: "Couples Suite",
-    rating: 5,
-    avatar: "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80"
-  },
-  {
-    id: "4",
     quote: "The mineral thermal soak and herbal tea lounge left me feeling lighter and deeply rested.",
-    author: "Priya Deshmukh",
-    role: "Wellness Coach",
+    author: "Arjun Sengupta",
+    role: "Guest",
     company: "Hydrotherapy",
     rating: 5,
-    avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80"
-  },
-  {
-    id: "5",
-    quote: "Unmatched stillness and personalized care. The Rose Quartz Facial gave my skin an instant glow.",
-    author: "Nadia Kapoor",
-    role: "Interior Stylist",
-    company: "Facial & Glow",
-    rating: 5,
-    avatar: "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=200&q=80"
+    avatar: guestMan1
   }
 ];

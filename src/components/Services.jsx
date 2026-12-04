@@ -21,7 +21,7 @@ export default function Services({ onBookTreatment }) {
       <div className="max-w-7xl mx-auto px-6 sm:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-8 gap-5">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -46,7 +46,7 @@ export default function Services({ onBookTreatment }) {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-wrap gap-2 bg-white/80 backdrop-blur-sm p-1.5 rounded-xl border border-stone-200/80 shadow-sm"
+            className="inline-flex flex-wrap sm:flex-nowrap items-center justify-center sm:justify-start gap-1.5 bg-white/90 backdrop-blur-sm p-1.5 rounded-xl border border-stone-200/80 shadow-sm self-start lg:self-auto"
           >
             {categories.map((cat) => {
               const isActive = activeCategory === cat;
@@ -54,7 +54,7 @@ export default function Services({ onBookTreatment }) {
                 <button
                   key={cat}
                   onClick={() => setActiveCategory(cat)}
-                  className={`relative px-4 py-2 rounded-lg text-xs uppercase tracking-wider font-medium transition-colors duration-300 ${
+                  className={`relative px-3.5 sm:px-4 py-2 rounded-lg text-xs uppercase tracking-wider font-medium whitespace-nowrap transition-colors duration-300 ${
                     isActive
                       ? 'text-spa-50'
                       : 'text-stone-600 hover:text-sage-700'

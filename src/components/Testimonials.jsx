@@ -20,7 +20,7 @@ const videoStories = [
     src: video2,
     ritual: 'Thermal Hydrotherapy',
     feedback: 'Peaceful atmosphere from the first moment. The warm mineral bath felt deeply restorative.',
-    author: 'Rohan Kapoor',
+    author: 'Ishita Verma',
     location: 'Bandra West',
     rating: 5,
   },
